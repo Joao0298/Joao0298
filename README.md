@@ -20,6 +20,18 @@ Atuo em uma jornada de desenvolvimento que conecta **Data Science e Desenvolvime
 - 🤖 **Inteligência Artificial:** aplicações com IA, modelos preditivos e agentes.
 - 🧩 **Engenharia de software:** organização de código, versionamento e construção incremental de produtos.
 
+
+## Projetos em destaque
+- [atlas-skills](https://github.com/Joao0298/atlas-skills) — 40 skills de agentes + NexIA Atlas OS
+- [AGF](https://github.com/Joao0298/AGF) — gestão financeira, DRE dinâmica e indicadores
+- [Agente LangChain](https://github.com/Joao0298/Agente-de-IA-com-Planejamento-em-Python-usando-LangChain) — agente Python com planejamento
+- [Challenge Alura Store](https://github.com/Joao0298/Challenge-Alura-Store) — análise de e-commerce
+- [Telecom X Churn](https://github.com/Joao0298/-Challenge-Alura-Telecom-X_2) — previsão de churn
+- [AgroChain](https://github.com/Joao0298/AgroChain) — dados e IA para agronegócio
+
+## Stack
+Python, SQL, TypeScript, JavaScript, Next.js, React, Java, PostgreSQL, Supabase, n8n, APIs, LLMs, RAG, BI e automação.
+
 ## 🚀 Projetos em destaque
 
 <table>
